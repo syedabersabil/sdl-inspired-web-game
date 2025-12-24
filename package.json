@@ -1,0 +1,27 @@
+{
+  "name": "sdl-inspired-web-game",
+  "version": "1.0.0",
+  "description": "Professional HTML5 space shooter game using SDL Game Development patterns",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "game",
+    "html5",
+    "javascript",
+    "sdl",
+    "space-shooter",
+    "game-development",
+    "oop",
+    "design-patterns"
+  ],
+  "author": "syedabersabil",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/syedabersabil/sdl-inspired-web-game.git"
+  },
+  "homepage": "https://github.com/syedabersabil/sdl-inspired-web-game#readme"
+}
