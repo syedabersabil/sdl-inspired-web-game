@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDL-Inspired Space Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <canvas id="gameCanvas"></canvas>
+        <div id="debugInfo" class="debug-panel">FPS: 60 | Objects: 0</div>
+    </div>
+    
+    <!-- Load game architecture modules -->
+    <script src="js/Vector2D.js"></script>
+    <script src="js/LoaderParams.js"></script>
+    <script src="js/GameObject.js"></script>
+    <script src="js/GameObjectFactory.js"></script>
+    <script src="js/InputHandler.js"></script>
+    <script src="js/TextureManager.js"></script>
+    <script src="js/CollisionManager.js"></script>
+    
+    <!-- Game Objects -->
+    <script src="js/Player.js"></script>
+    <script src="js/Enemy.js"></script>
+    <script src="js/Bullet.js"></script>
+    <script src="js/MenuButton.js"></script>
+    <script src="js/AnimatedGraphic.js"></script>
+    
+    <!-- Game States -->
+    <script src="js/GameState.js"></script>
+    <script src="js/MenuState.js"></script>
+    <script src="js/PlayState.js"></script>
+    <script src="js/PauseState.js"></script>
+    <script src="js/GameOverState.js"></script>
+    <script src="js/GameStateMachine.js"></script>
+    
+    <!-- Main Game Class -->
+    <script src="js/Game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
